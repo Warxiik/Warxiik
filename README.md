@@ -1,4 +1,4 @@
-# Hi, I'm Nikolas Buncek 👋
+﻿# Hi, I'm Nikolas Bunček 👋
 
 **Software engineer who builds across the whole stack** — from ML pipelines in Python, to C/C++ simulation and analysis tooling, down to firmware for hardware I designed myself.
 
