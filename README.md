@@ -14,6 +14,7 @@ I like problems where correctness is measurable: calibrated models, deterministi
 | **[hydra-slicer](https://github.com/Warxiik/hydra-slicer)** | Slicer for *simultaneous* multi-nozzle 3D printing — N independent nozzles printing the same part in parallel, with coordinated G-code streams and collision-aware scheduling | Python |
 | **[memprof](https://github.com/Warxiik/memprof)** | Static analyzer for C that detects leaks, double-free, use-after-free and buffer overflows — without running the program | C |
 | **[lap-time-sim-engine](https://github.com/Warxiik/lap-time-sim-engine)** | Deterministic fixed-timestep lap-time simulator: point-mass vehicle model, friction-circle tyres, aero — bitwise-identical results across runs | C++17 |
+| **[volley](https://github.com/Warxiik/volley)** | Zero-dependency async HTTP load tester — hand-rolled HTTP/1.1 client on asyncio streams, keep-alive, latency percentiles, terminal histograms | Python |
 
 🖨️ **Ongoing:** *Hydra* — a dual-nozzle 3D printer with fully independent XY motion per nozzle. Custom firmware (Raspberry Pi CM5 + RP2040) and the slicer above, built as one system.
 
